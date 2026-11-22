@@ -73,6 +73,7 @@ Many,quantity,0,unclear,0,null,0
 Few, quantity,0,small,0,null,0
 
 Creditable, quantity, 0, true, 0, reference, 0
+Exactly, dimension, 0, true, 0, adverb, 0
 
 Quickly, age, 0, hot, 0, adverb, 0
 Superlative, null, 0, null,0, superlative,0
@@ -116,7 +117,8 @@ Unwilling or resentful,quality,0,unwilling,0,null,0
 Unconscious or unaware,ability,0,unwilling,0,null,0
 Hard,property,0,unwilling,0,null,0
 Far or hardly,age,0,unwilling,0,null,0
-Cursed,social,0,unwilling,0,null,0
+Obnoxious,social,0,unwilling,0,null,0
+    Despised,social,0,unwilling,0,null,0   
 Ugly,color,0,unwilling,0,null,0
 
 Complete,quality,0,full,0,null,0

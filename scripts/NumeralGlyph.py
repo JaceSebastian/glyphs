@@ -76,7 +76,7 @@ class NumeralGlyph(glyph):
         # type slot
         if '.' in word:
             word, numtype = word.split('.', 1)
-            numtype = numtype.strip() if numtype.strip() else None
+            numtype = numtype.strip().lower() if numtype.strip() else None
         else:
             numtype = "null"
 

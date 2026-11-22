@@ -59,7 +59,7 @@ class nounGlyph(glyph):
         fire (implied Indef and Nom if unmarked.)
         '''
         self.glossing = "Glossing not showing up."
-        if word in self.glyph_list:
+        if word.title() in self.glyph_list:
             for feature_name, rotation in self.glyph_list[word]:
                 fencoding = np.array(self.encodings[feature_name]).reshape(self.attr_num, self.num)
                 fencoding = self.rotateGlyph(fencoding, rotation) 
@@ -82,12 +82,12 @@ class nounGlyph(glyph):
             features.append(("NoNumber",0))
         if '.' in word:
             word, case = word.split('.', 1)
-            case_feature = (case.strip() if case.strip() else "Nom",0)
+            case_feature = (case.strip().lower() if case.strip() else "Nom",0)
         else:
             case = "Nom"
             case_feature = ("Nom",0)
         
-        root = word.strip()
+        root = word.strip().title()
         if not root:
             raise ValueError(f"No root noun found in '{word}'")
         if root not in self.glyph_list:
@@ -136,7 +136,7 @@ if __name__ == "__main__":
                      line_kwargs=[])
 
     commands = test_obj._getSampleCommands() #("base")
-    test_obj.demoprint(commands,cell_size=1)
+    test_obj.demoprint(["Law"],cell_size=1)
 
 
 

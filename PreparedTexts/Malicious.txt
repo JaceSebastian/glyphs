@@ -1,0 +1,27 @@
+#"I know of no method to secure the repeal of bad or obnoxious laws so effective as their stringent execution."
+#— President Ulysses S. Grant, first inaugural address, 1869
+
+Summoner.Nom:5
+know.Present:10
+Not:4
+About:6
+a:method.Nom:12 
+#^check if this is Acc or Nom???
+For:6
+obtain.gentive:10
+#un:4 +
+#the un-invoke-mentions
+Law.Gen:12 
+#^or 5?
+Bad.Gen:9
+Or:4
+obnoxious.Gen:9
+effective.comparative:9
+#^ more X than
+follow.gerund:10
+law.gen:12
+exactly:9
+Period:1
+
+
+

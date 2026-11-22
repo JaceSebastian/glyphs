@@ -21,7 +21,6 @@ None of:4
 Accumulate.Past Participle:10
 Or:4
 Beyond:7 + Store.Past Participle:10
-]:1
 Vitality.Acc:5
 Summoner.Gen:5
 Period:1

@@ -133,7 +133,7 @@ class glyph:
 
     def _getBinaryArray(self, word):
         self.glossing = word
-        if word in self.glyph_list:
+        if (word in self.glyph_list) or (word.title() in self.glyph_list):
             feats = self.glyph_list[word]
         else:
             feats = self._readFeatureList(word)
