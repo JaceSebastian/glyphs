@@ -45,18 +45,18 @@ class appositionGlyph(glyph):
                 self.glyph_list[word] = features
 
 
-    def getLeftAnchor(self):
-        x, y = self._base_points()
-        height = np.max(y) - np.min(y)
-        return (0,(np.min(y) + np.max(y)) / 2)
+    # def getLeftAnchor(self):
+    #     x, y = self._base_points()
+    #     height = np.max(y) - np.min(y)
+    #     return (0,(np.min(y) + np.max(y)) / 2)
     
-    def getRightAnchor(self):
-        x, y = self._base_points()
-        height = np.max(y) - np.min(y)
-        return (height/3,(np.min(y) + np.max(y)) / 2)
+    # def getRightAnchor(self):
+    #     x, y = self._base_points()
+    #     height = np.max(y) - np.min(y)
+    #     return (height/3,(np.min(y) + np.max(y)) / 2)
     
-    def getRightAscendingAnchor(self):
-        return self.getRightAnchor()
+    # def getRightAscendingAnchor(self):
+    #     return self.getRightAnchor()
 
 
 if __name__ == "__main__":

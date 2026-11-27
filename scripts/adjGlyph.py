@@ -13,6 +13,7 @@ import math
 import ast
 
 class adjGlyph(glyph):
+    '''Adjectives don't have case marking. Need a morpheme ligature to show that. '''
     def __init__(self, *args, **kwargs):
         super().__init__(*args, **kwargs)
   # subclass-specific initialization
@@ -115,7 +116,7 @@ class adjGlyph(glyph):
         elif wordclass == "superlative":
             return_value += "-est"
         elif wordclass == "comparative":
-            return_value += "-er"
+            return_value = "more "+ return_value + " (than) "
 
         self.glossing = return_value
         return return_value
@@ -126,9 +127,10 @@ class adjGlyph(glyph):
 if __name__ == "__main__":
     test_obj = adjGlyph(bases.polygon,base_kwargs=[],line_fn=line_shapes.straight,line_kwargs=[])
     #commands = list(test_obj.glyph_list.keys())[:45]
-    commands = test_obj._getSampleCommands()
-    commands.append("clear.adverb") #This is not working Todo
-    commands.append("Early")
+    #commands = test_obj._getSampleCommands()
+    commands = list(test_obj.encodings.keys())
+    #commands.append("clear.adverb") #This is not working Todo
+    #commands.append("Early")
     test_obj.demoprint(commands, cell_size=1)
 
 

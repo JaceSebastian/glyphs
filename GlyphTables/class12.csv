@@ -89,6 +89,7 @@ Otherworld, demonic,0, place,0
 
 Completion, end,0, time, 0
 Boundary, end,0, domain,0
+Death, end, 0, body, 0
 
 Fire, sun, 0, essence,0
 Day, sun,0, span,0
@@ -123,5 +124,7 @@ Reason,start,0,source,0
 
 Thing, What,0, null,0
 Who, Who, 0, null,0
+
+Method, null,0, method,0
 
 

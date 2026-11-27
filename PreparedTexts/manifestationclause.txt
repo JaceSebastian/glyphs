@@ -12,7 +12,7 @@ ThePL:Order.Acc:12
 Summoner.Gen:5
 For:6
 All:4
-Some:Moment.Nom:12
+PL:Moment.Nom:12
 Whilst:6
 Contract.Nom:5
 Is:4
@@ -43,6 +43,5 @@ Act:10
 Not:4
 Certainty.Prop:12
 Death.Gen:12
-
 Period:1
 

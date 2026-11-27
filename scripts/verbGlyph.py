@@ -107,8 +107,9 @@ if __name__ == "__main__":
                      line_fn=line_shapes.straight,
                      line_kwargs=[])
 
-    commands = test_obj._getSampleCommands()
-    test_obj.demoprint(commands, 5)
+    #commands = test_obj._getSampleCommands()
+    commands = list(test_obj.encodings.keys())
+    test_obj.demoprint(commands, 7)
 
 
 

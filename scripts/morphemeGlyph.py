@@ -65,7 +65,7 @@ class morphemeGlyph(glyph):
             word, case = word.split('.', 1)
             features.append((case.strip().lower(), 0))
 
-        root = word.strip()
+        root = word.strip().title()
         if not root:
             raise ValueError(f"No root morpheme found in '{word}'")
         if root not in self.glyph_list:
@@ -101,8 +101,9 @@ if __name__ == "__main__":
                      line_fn=line_shapes.straight,
                      line_kwargs=[])
 
-    commands = test_obj._getSampleCommands()
-    test_obj.demoprint(commands)
+    #commands = test_obj._getSampleCommands()
+    commands = list(test_obj.encodings.keys())
+    test_obj.demoprint(commands, 6)
 
 
 

@@ -129,6 +129,7 @@ if __name__ == "__main__":
                      line_kwargs=[])
 
     #commands = list(test_obj.glyph_list.keys())
+    #commands = list(test_obj.encodings.keys())
     commands = test_obj._getSampleCommands("glyphs")#"glyphs"
     test_obj.demoprint(commands, cols=5, cell_size=1)
 

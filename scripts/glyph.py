@@ -260,6 +260,7 @@ class glyph:
     def getInflection(self, conj, glossingStr):
         '''Note that this is a temp fix until I find a conjugation package I like that keeps the archaic feel
         LemmInflect seems good for past participles and irregulars'''
+        conj = conj.title()
         if (conj == "Inf"):
             glossingStr = "To " + glossingStr
         elif (conj == "Passive" or conj == "Passive Past"):

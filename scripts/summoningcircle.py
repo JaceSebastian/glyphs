@@ -10,7 +10,7 @@ from scripts.logicalGlyph import logicalGlyph
 from scripts.deonticGlyph import deonticGlyph
 from scripts.pronounGlyph import PronounGlyph
 from scripts.sequiGlyph import sequiGlyph
-from scripts.NumeralGlyph import NumeralGlyph
+from scripts.numGlyph import NumeralGlyph
 from scripts.adjGlyph import adjGlyph
 from scripts.verbGlyph import verbGlyph
 from scripts.syllableGlyph import syllableGlyph

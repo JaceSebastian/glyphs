@@ -1,15 +1,14 @@
-D) Figure out how I want to order adjectives. Might do like Japanese particle, 
+D) Figure out how I want to order adjectives. I think I need to just figure out how to mark predicate adjectives and Might do like Japanese particle, 
     with n=2 glyph as the linking particle. so Red House -> house that-is red. 
     that has to attach to each adj. Old red house or maybe have common adj as ADJ-Noun while rest are Noun Adj.Proprietive
-F) Applicatives??
+F) Applicatives?? Just generally fix the morpheme glyph.
 J) Fix all sample texts to have correct glyphs after revisions. like with. and sequi scope binding.
 L) Fix sequi to read ], ][, ], and other "inflections"
 N) Fix spacing for punctuation glyphs in typewriter.py
-P) Figure out why syllabary is duplicating some vowels when called on features???
-Q) Confirm all encodings are symetrically oriented as intended.
+Q) Set up main to show individual encodings or glyphs (removing duplicates). Confirm all encodings are symetrically oriented as intended.
 R) add a return to the typewriter, so i can have lines of text
-U) Migrate all conjugations to the glyph class (In progress)
-
+U) Migrate all conjugations and to the glyph class (In progress) and avoid having separate _get_binary_encoding funcions where possible.
+V) Fix apposition glyphs. make puncuation glyphs have a null = empty dot option?
 
 
 ###################################3
@@ -29,3 +28,4 @@ M) I know that I want ligatures to show scope to some extent, so need to finaliz
 T) Make alt pronouns
 S) Fill out syllabary (Note, some vowels still not finalized)
 O) fix dots so they are smaller and match the colorscheme instead of staying maroon for everything.
+P) Figure out why syllabary is duplicating some vowels when called on features???

@@ -8,7 +8,7 @@ from logicalGlyph import logicalGlyph
 from deonticGlyph import deonticGlyph
 from pronounGlyph import PronounGlyph
 from sequiGlyph import sequiGlyph
-from NumeralGlyph import NumeralGlyph
+from scripts.numGlyph import NumeralGlyph
 from adjGlyph import adjGlyph
 from verbGlyph import verbGlyph
 from syllabaryGlyph import syllableGlyph
@@ -102,7 +102,7 @@ def parse_file(filepath: str) -> list[str]:
 def resolve_and_draw(spec_str: str, ax, draw_kwargs: dict):
     if '+' in spec_str:
         sub_specs = [s for s in parse_ligature(spec_str)]
-        print("Ligature detected:", sub_specs)
+       # print("Ligature detected:", sub_specs)
         ligature_ordinal =0
         glossing =""
         for spec in sub_specs:

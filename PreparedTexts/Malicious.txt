@@ -5,23 +5,23 @@ Summoner.Nom:5
 know.Present:10
 Not:4
 About:6
-a:method.Nom:12 
+A:method.Nom:12 
 #^check if this is Acc or Nom???
 For:6
-obtain.gentive:10
-#un:4 +
+obtain.gerundive:10
+Un-:7 + invoke:10 + -ment:7
 #the un-invoke-mentions
-Law.Gen:12 
+PL:Law.Gen:12 
 #^or 5?
-Bad.Gen:9
+Bad.adj:9
 Or:4
-obnoxious.Gen:9
+obnoxious.adj:9
+That:6
+Is:4
 effective.comparative:9
-#^ more X than
-follow.gerund:10
-law.gen:12
+follow.gerundive:10
+ThePL:law.gen:12
 exactly:9
 Period:1
-
 
 
